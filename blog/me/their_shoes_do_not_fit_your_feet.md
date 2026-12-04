@@ -39,12 +39,52 @@ I had repeatedly emphasized that seafood was not my thing, but his reply still p
 
 From then on, I often started asking others whether they liked something before making any comments, and the PCT became a really helpful tool as a more general way of understanding others than simply putting myself in their shoes.
 
+## The Limits of Language
+
+I thought about a classic philosophical (or anthropic) problem multiple times when I was a kid: what particular characteristics distinguish humans from animals? When I was in primary school, the standard answer was "using and inventing tools."
+
+But what if a smart chimpanzee one day creates a knife and uses it to cut meat? Should we separate it from other animals, given the intelligence it demonstrates by creating the tool? My answer was no, as this does not seem to be a decisive ability that would allow it to become part of human civilization.
+
+My answer to this philosophical problem is that language ability, including listening, speaking, reading, and writing, allows us to communicate with one another, collaborate on tasks, and pass on our knowledge and experience to future generations. It is what differentiates us from other animals. If any species, by some chance, evolves to acquire this ability, which is nearly impossible, then perhaps we need to leave room for them.
+
+There is much more I want to discuss regarding this topic, but it is not the subject of this section. What I'll be covering here is the deficiencies of language as a tool.
+
+In machine learning, there is an interesting model called an autoencoder. It consists of an encoder, which maps an input into a representation (i.e., a vector), and a decoder, which reconstructs the original input from that representation. The objective is to make the input and the reconstructed output as similar as possible.
+
+Humans act like autoencoders in some ways. In the era before photography existed, when a person saw a scene and wanted to share it with a friend, all they could do was describe it in words and send the writing to their friend, who would then imagine the scene in their head based on the description.
+
+But how similar would the imagined picture be to the scene the writer actually witnessed? It depends heavily on how good and accurate the description is and how strong the friend's imagination is.
+
+Let's dive a bit deeper. Logically speaking, we learn languages by perceiving the world through our senses and connecting those perceptions with words. If a person's experience related to a specific word is insufficient, then such connections are not well established, and they may struggle when the word appears in a passage or conversation.
+
+In addition, two people with different experiences may have different understandings of the same word. That's why a thousand people can define the word "love" in a thousand different ways.
+
+Because of the inherent ambiguities of natural languages, people can hardly make others construct the same picture in their minds as they themselves do, let alone convey things that are even harder to describe, such as feelings and abstract thoughts. As an INTJ, my least favorite consoling sentence is, "I understand your feelings so well." I strongly believe that they don't, and it sounds like a pure lie to me. Plus, it doesn't really solve any of the problems causing my depression.
+
+Compared with the information received directly through the five senses and the internal feelings that subsequently arise, the amount of information that languages can convey is extremely limited. Therefore, I often regard languages as a "low-dimensional" approach to information transmission among humans. In contrast, music, pictures, and videos are higher-dimensional forms of communication. Our brains constantly manage to associate low-dimensional words with high-dimensional perceptions.
+
 ## The Color Blindness Paradox
 
+The perceptions internal feelings arise in our brains after receiving the same input from the environment differ among people, as we discussed in the previous section. I suggest that distinct experiences of different people lead to different connection establishment, which subsequently enables them to associate with different objects.
+
+But it turns out that such difference can also stem from genetics. [红绿色盲患者无法区分红色和绿色，因为在他们眼里这两种颜色极其相近。全色盲患者的眼里世界甚至是黑白的。为他们感到惋惜的同时，不由得让我们思考：我们看见的世界和别人看见的世界真的相同吗？这个思考引出了一个很有意思的悖论：假设A看到的绿色在B的眼里是红色，而他们都把那种颜色称作“绿色”，则A和B都无法意识到对方对这一颜色的感知是不相同的。]
+
+To seriously discuss this problem, we need to separate the process of perceptions into two stages. A person receives an input from the environment through senses, and they form perceptions directly in their minds. We define these perceptions as **first perceptions**. It describes the mapping from environment inputs to some outputs processed by some "firmwares" in our brains. The person is then aware of the perceptions in their conciousness. Then, the perceptions cause the connected perceptions, which are learned [后天地], to arise. Words are considered to be second perceptions, as they are completely learned [后天地]. We refer these perceptions as **second perceptions**. 
+
+Note that the two stages may not happen in sequence. They can overlap or [间断进行]. But to make it easy to understand at the beginning, let's assume that the stages happen in order.
+
+Define $f$ as first perception mapping, which maps environmental inputs into first perceptions, and $s$ as second perception mapping, which maps the first perceptions in the second perceptions. Let perceptions be a set of perception, each is represented as a vector $p$.
+
+Now, suppose a person $A$ receives an input $x$ and come up with a word $W$. Because $W$ is a second perception as defined, we know:
+
+$$
+W \in s(f(x))
+$$
+
+First perceptions can hardly be conveyed, because no matter what we use to express our first perceptions, including languages and gestures, are learned from the agreements set by human societies. But there are some counterexamples, such as facial expessions and body reactions that are completely controlled by our instrinsic [本能], which is [先天的].
+
+Imagination: $s^{-1}$
+
 (What you think and feel is not what other think and feel, and vice versa.)
-
-## Language Encoding and Decoding
-
-(Language is a very fragile and incomplete media when it comes to convey high-dimensional information.)
 
 ## Demand and Supply In Relationships

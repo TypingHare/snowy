@@ -30,11 +30,11 @@ MBTI (Myers-Briggs Type Indicator) has become quite prevalent over the past deca
 
 **My MBTI is INTJ, as of Sep 6, 2026.**
 
-### Introversion (69%)
+### Introversion (75%)
 
 My solitary style is quite noticeable that many people surrounding me first thought that I'm extremely introverted. But the percentage tells that I'm not that much. In fact, I recently discovered that I'm relatively extraverted among introverted people, because I can always talk nonstop in an one-on-one conversation.
 
-But, I'm only interested in topics requiring deep thinking and allowing my mind to spread out quite a bit. I don't like gathering shallow information, and hence I can't feel showing of uninterested when people keep throwing [八卦消息] at me one after one.
+But, I'm only interested in topics requiring deep thinking and allowing my mind to spread out quite a bit. I don't like gathering shallow information, and hence I can't feel showing of uninterested when people keep throwing gossips at me one after one.
 
 When I was in high school, I was often considered as an extrovert, as I often offered help to peers and talk about a problem for a long time, no matter with whom. But all of that came from an illusion because of my altruism, a big distingushable part in my personality. When I stay in a community where most are strongly connected, I find it fun to help others out, especially if there is a chance to show off some of my talents.
 
@@ -52,7 +52,7 @@ I remember vaguely that my first test on MBTI said that my intuition was around 
 
 There are two science fields that I enjoy the most, one is biology, the other is computer science. I like the former because it tells me how surrendipidous our we humans are, and gives me a reason to cherish it. I love the latter because I can turn my whimsical ideas into reality at will. These two fields have a great common in complicated and intricate architecture that require abstract thinking and pattern recognition ability to better understand them.
 
-Since I was kid, creating new things by combining possessed materials with existing tools has been a great pleasure of mine. One thing that I'm weirder than other kids was that I often give up what I already built and started from scratch again, if I was not satisfied with the current design. It turns out that in many situations, I care more about the perfectness in design over reaching the goal. Or, the intention of starting to create things is to seek a wonderful design instead of really getting to somewhere. In that sense, I enjoy the intermediate process more than many people. 
+Since I was kid, creating new things by combining possessed materials with existing tools has been a great pleasure of mine. One thing that I'm weirder than other kids was that I often give up what I already built and started from scratch again, if I was not satisfied with the current design. It turns out that in many situations, I care more about the perfectness in design over reaching the goal. Or, the intention of starting to create things is to seek a wonderful design instead of really getting to somewhere. In that sense, I enjoy the intermediate process more than many people.
 
 However, such perfectionism often bothers me and others, because I value architecture very much and spend much time designing it at the beginning without having any deliverables. Others think I'm lazy and keep finding execuses for not moving forward, while I defense myself with the significance of having a great foundation where things are built on top of.
 
@@ -62,6 +62,4 @@ Later, I found the answer. First, most people want the outcomes instead of a goo
 
 ### Thinking (78%)
 
-
-
-### Judging (57%)
+### Judging (60%)
